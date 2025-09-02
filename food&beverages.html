@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <link rel="stylesheet" href="styles.css">
+  <title>Hotel Sogo Food & Drinks Menu</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+    body{
+    font-family: "Montserrat", sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(209, 223, 235);
+}
+
+.navbar {
+    z-index: 9999;
+    width: 100%;
+    display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color:   #ff0000;
+  padding: 0 10px;
+ position: fixed;
+transition: all 0.3s ease;
+  
+}
+
+
+.logo{
+    
+    width: 250px;
+    height: 100px;
+}
+
+
+li, a{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    color: rgb(221, 212, 212);
+}
+
+
+header {
+    justify-content: flex-end;
+    display: flex;
+    text-align: right;
+
+}
+
+
+.nav__links {
+    list-style: none;
+    
+}
+
+.nav__links li {
+    font-family: "Montserrat", sans-serif;
+    padding-top: auto;
+    display: inline-block;
+    padding:  20px;
+}
+
+
+.nav__links li a {
+
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease 0s;
+    
+}
+.nav__links li a:hover{
+    color: rgb(197, 84, 122);
+    
+}
+
+
+    .containers {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 10px;
+    }
+    h2 {
+      color: #b22222;
+      border-bottom: 2px solid #b22222;
+      padding-bottom: 5px;
+    }
+    .menu-grid {
+      height: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px 15px;
+    }
+    .menu-item {
+      background: #fad7d7;
+      border: 1px solid #d32c2c;
+      border-radius: 10px;
+      overflow: hidden;
+      width: calc(33.333% - 13.33px);
+      box-shadow: 0 5px 10px rgba(207, 17, 17, 0.1);
+      text-align: center;
+    }
+    .menu-item img {
+      width: 100%;
+      height: 50%;
+      display: block;
+    }
+    .menu-item p {
+      margin: 0;
+      padding: 5px;
+      font-weight: bold;
+    }
+
+    footer {
+  background-color: #c71d1d;
+  text-align: center;
+  padding: 30px 10px;
+  font-size: 14px;
+  border-top: 1px solid #ddd;
+}
+
+
+  </style>
+</head>
+<body>
+
+     <nav class="navbar">
+    <header>
+    <img class="logo" src="sogokoto.jpg" alt="logo">
+      <ul class="nav__links">
+      <li><a href="index.html"></a></li>
+      <li><a href="home.html">HOME</a></li>
+      <li><a href="aboutUs.html">ABOUT US</a></li>
+      <li><a href="promo.html">PROMOS & DISCOUNTS</a></li>
+      <li><a href="gallery.html">GALLERY</a></li>
+      <li><a href="food&beverages.html">FOOD & BEVERAGES</a></li>
+      </ul>
+      </nav>
+    </header>
+
+    <br> <br> <br> <br> <br> 
+
+  <header>
+    <img src="foodsbanner.jpg" alt="hotel sogo banner" />
+  </header>
+
+  <div class="containers">
+    <h2>Food & Drinks Menu</h2>
+    <div class="menu-grid">
+
+      <div class="menu-item">
+        <img src="beeftapa.jpg" alt="Beef Tapa with Garlic Rice" />
+        <p>Beef Tapa with Garlic Rice</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="adobo.jpg" alt="Chicken Adobo" />
+        <p>Chicken Adobo</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="pancitkanton.jpg" alt="Pancit Canton" />
+        <p>Pancit Canton</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="sandwhich.avif" alt="Clubhouse Sandwich" />
+        <p>Clubhouse Sandwich</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="fries.jpg" alt="French Fries" />
+        <p>French Fries</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="coke.jpg" alt="Soft Drinks" />
+        <p>Soft Drinks (Coke, Sprite, Royal)</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="juice.jpg" alt="Orange Juice" />
+        <p>Fruit Juice (Orange)</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="water.webp" alt="Mineral Water" />
+        <p>Mineral Water</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="coffee.jpg" alt="Hot Coffee" />
+        <p>Hot Coffee</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="icedtea.jpg" alt="Iced Tea" />
+        <p>Iced Tea</p>
+      </div>
+
+    </div>
+  </div>
+
+ 
+  
+</body>
+</html>

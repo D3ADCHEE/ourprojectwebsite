@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hotel Sogo Guest Info</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: url('https://www.transparenttextures.com/patterns/asfalt-light.png');
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 30px;
+      background-color: rgba(255, 255, 255, 0.9);
+      border-left: 1px solid #ccc;
+      border-right: 1px solid #ccc;
+    }
+
+    h1 {
+      color: red;
+      font-size: 60px;
+      margin: 10px 0;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin: 5px 0;
+    }
+
+    .inquiry {
+      margin: 5px 0;
+      font-size: 14px;
+    }
+
+    .phone {
+      color: red;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    form {
+      margin-top: 30px;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 5px;
+      text-align: left;
+      width: 80%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"] {
+      width: 80%;
+      padding: 10px;
+      margin-bottom: 20px;
+      font-size: 16px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .button-container {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      font-size: 16px;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .btn-previous {
+      background-color: red;
+    }
+
+    .btn-reserve {
+      background-color: green;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>WELCOME TO</h2>
+    <h1>HOTEL SOGO</h1>
+    <div class="inquiry">for inquiry call</div>
+    <div class="phone">87900-900</div>
+    <h2>SO CLEAN... SO GOOD!</h2>
+    <h2><strong>Room Reservation</strong></h2>
+
+    <form>
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Your E-mail</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Your Phone</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <div class="button-container">
+        <a href="index.html" class="btn btn-previous">Previous</a>
+        <button type="submit" class="btn btn-reserve">Reserve</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

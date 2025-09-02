@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hotel Sogo Reservation</title>
+  <style>
+    body {
+    color: rgb(116, 6, 6);;
+    background-color: rgb(116, 6, 6);
+     font-family: Arial, sans-serif;
+    background: url('https://www.transparenttextures.com/patterns/asfalt-light.png');
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 30px;
+      background-color: rgba(255, 255, 255, 0.9);
+      border-left: 1px solid #ccc;
+      border-right: 1px solid #ccc;
+    }
+
+    h1 {
+      color: red;
+      font-size: 60px;
+      margin: 10px 0;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin: 5px 0;
+    }
+
+    .inquiry {
+      margin: 5px 0;
+      font-size: 14px;
+    }
+
+    .phone {
+      color: red;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    label {
+      font-weight: bold;
+      margin-top: 15px;
+      display: block;
+    }
+
+    input[type="date"],
+    input[type="time"],
+    select {
+      width: 80%;
+      padding: 10px;
+      margin: 5px auto 20px;
+      display: block;
+      font-size: 16px;
+    }
+
+    .check-rates {
+      font-size: 14px;
+      margin-bottom: 20px;
+      color: #007BFF;
+      cursor: pointer;
+    }
+
+    .next-button {
+      padding: 12px 30px;
+      font-size: 18px;
+      background-color: red;
+      color: white;
+      border: none;
+      cursor: pointer;
+      margin-top: 30px;
+      border-radius: 4px;
+    }
+
+    .next-button:hover {
+      background-color: darkred;
+    }
+
+    .next-button {
+  display: inline-block;
+  padding: 12px 30px;
+  font-size: 18px;
+  background-color: red;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  margin-top: 30px;
+}
+
+.next-button:hover {
+  background-color: darkred;
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div>
+      <h2>WELCOME TO</h2>
+      <h1>HOTEL SOGO</h1>
+      <div class="inquiry">for inquiry call</div>
+      <div class="phone">87900-900</div>
+      <h2>SO CLEAN... SO GOOD!</h2>
+      <h2><strong>Room Reservation</strong></h2>
+    </div>
+
+    <form>
+      <label for="checkin-date">Check-in Date</label>
+      <input type="date" id="checkin-date" name="checkin-date">
+
+      <label for="checkout-date">Check-out Date</label>
+      <input type="date" id="checkout-date" name="checkout-date">
+
+      <label for="checkin-time">Check-in Time</label>
+      <input type="time" id="checkin-time" name="checkin-time">
+
+      <div class="check-rates">Check Rates</div>
+
+      <label for="branch">Select Branch</label>
+      <select id="branch" name="branch">
+        <option>-- SELECT --</option>
+        <option>Manila</option>
+        <option>Quezon City</option>
+        <option>Makati</option>
+      </select>
+
+      <label for="room">Select Room</label>
+      <select id="room" name="room">
+        <option>-- SELECT --</option>
+        <option>Premium</option>
+        <option>Deluxe</option>
+        <option>Suite</option>
+      </select>
+
+      <label for="hours">Hours</label>
+      <select id="hours" name="hours">
+        <option>-- SELECT --</option>
+        <option>3 Hours</option>
+        <option>6 Hours</option>
+        <option>12 Hours</option>
+        <option>24 Hours</option>
+      </select>
+
+      <a href="onlinebooking.html" class="next-button">Next</a>
+     
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <title>About Us</title>
+    <style>
+      body {
+  background-color: rgb(24, 9, 9);
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #ee0b0b;
+}
+
+      .navbar {
+        height: auto;
+    z-index: 9999;      
+    width: 100%;
+    display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color:  rgb(248, 6, 6);
+  padding: 0 10px;
+ position: fixed;
+transition: all 0.3s ease;
+  
+}
+
+
+.logo{
+    
+    width: 250px;
+    height: 100px;
+}
+
+
+li, a{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    color: rgb(221, 212, 212);
+}
+
+
+header {
+    justify-content: flex-end;
+    display: flex;
+    text-align: right;
+
+}
+
+
+.nav__links {
+    list-style: none;
+    
+}
+
+.nav__links li {
+    padding-top: auto;
+    display: inline-block;
+    padding:  20px;
+}
+
+
+.nav__links li a {
+
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease 0s;
+    
+}
+.nav__links li a:hover{
+    color: rgb(197, 84, 122);
+    
+}
+
+
+        .image-container1{
+border: #5c522a;
+border-top: #111;
+
+}
+.image-container1 img{
+  width: 100%;
+}
+
+section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.beginnings-section {
+  background-color: #fff;
+  flex-direction: row;
+}
+
+.service-section {
+  background: linear-gradient(to right, #fff0f5, #fffbe0, #f8f8f8);
+  flex-direction: left;
+}
+
+.service-section-1{
+  background: linear-gradient(to right, #fff0f5, #fffbe0, #f8f8f8);
+  
+  flex-direction: left;
+
+}
+
+.image-container {
+  flex: 1;
+  position: relative;
+  min-width: 900px;
+  
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  display:block;
+}
+
+.overlay-text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-size: 2em;
+  color: rgb(104, 104, 70);
+  font-weight: bold;
+}
+
+.text-container {
+  flex: 2;
+  padding: 30px 45px;
+  min-width: 300px;
+}
+
+h2 {
+  color: brown;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.read-more {
+  display: inline-block;
+  background-color: rgb(184, 108, 74);
+  color: black;
+  padding: 10px 20px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  text-shadow: #8b8053;
+}
+
+.read-more:hover {
+  background-color: #8b8053;
+  transform: translateY(-3px);
+}
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+
+.boxes {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 30px 10px;
+  background-color: white;
+}
+
+.box {
+  background-color: rgb(202, 184, 184);
+  border-radius: 8px;
+  width: 22%;
+  box-shadow: 0 4px 10px rgba(83, 66, 66, 0.1);
+  text-align: center;
+  padding: 20px;
+  margin: 15px 0;
+}
+
+.box h3 {
+  margin-top: 0;
+}
+
+.box p {
+  margin: 13px 0;
+}
+
+
+
+
+footer {
+  background-color: #c71d1d;
+  text-align: center;
+  padding: 30px 10px;
+  font-size: 14px;
+  border-top: 1px solid #ddd;
+}
+
+.footer-links {
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #333;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.bottom-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 20px;
+}
+      
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+    <header>
+    <img class="logo" src="sogokoto.jpg" alt="logo">
+            <ul class="nav__links">
+            <li><a href="index.html"></a></li>
+            <li><a href="home.html">HOME</a></li>
+            <li><a href="aboutUs.html">ABOUT US</a></li>
+            <li><a href="promo.html">PROMOS & DISCOUNTS</a></li>
+            <li><a href="gallery.html">GALLERY</a></li>
+            <li><a href="food&beverages.html">FOOD & BEVERAGES</a></li>
+            </ul>
+        </nav>
+    </header>
+   
+  <section class="about us-section1">
+    <div class="image-container1">
+      <img src="aboutusimg.jpg" alt="begin">
+    </div>
+  </section>/
+    
+    <section class="beginnings-section">
+    <div class="image-container">
+      <img src="ourbeginimg.jpg" alt="begin">
+    
+    </div>
+    
+      
+ 
+    <div class="text-container">
+      <h2>OUR BEGINNINGS</h2>
+      <p>
+        Hotel Sogo was founded in 1992 by two individuals who decided to come together to satisfy the public's growing clamor for a better and more convenient low-cost lodging. 
+        One was a hotel professional with over 20 years of experience in a leading motel chain, while the other was a commercial developer and an "AAA" licensed contractor.
+      </p>
+      <a href="#" class="read-more">READ MORE</a>
+    </div>
+  </section>
+
+  <section class="service-section">
+    <div class="text-container">
+      <h2>OUR EXCELLENT SERVICE</h2>
+      <p>
+        Upon entering any Hotel Sogo, guests are welcomed with a traditional Japanese bow to show the distinct level of courtesy and service that sets us apart from the competition. 
+        Our hotel lobbies and hallways are spacious plus in-house movie channels as well as piped-in-music are a regular feature in all Hotel Sogo branches.
+      </p>
+      <p>
+        Innovation is a constant at Hotel Sogo. We take pride in introducing an industry-first centralized 24-Hour Guest Assistance SMS Center where guests from any branch 
+        can communicate their concerns via text and get immediate assistance.
+      </p>
+
+      <a href="#" class="read-more">READ MORE!</a>
+    </div>
+  </section>
+
+  <section class="service-section-1">
+    <div class="text-container">
+      <h2>OUR GROWTH</h2>
+      <p>
+        Hotel Sogo opened its first branch near Monumento LRT Station in February 1993 and has steadily expanded to its current 39 branches nationwide. Plans are also in the pipeline to open up branches in neighboring Asian countries.
+
+Book
+      </p>
+      
+      
+      <a href="#" class="read-more">READ MORE</a>
+    </div>
+  </section>
+
+
+
+
+  
+  <div class="boxes">
+    <div class="box">
+      <h3>Book Now</h3>
+      <p>Hassle-free reservation right at your fingertips. Click here for more!</p>
+     
+    </div>
+
+    <div class="box">
+      <h3>Where to find Hotel Sogo?</h3>
+      <p>We're right here for you. Find us in our 52 branches nationwide.</p>
+      
+    </div>
+
+    <div class="box">
+      <h3>Share this page!</h3>
+      <p>Share your story with us and check our official pages below.</p>
+     
+    </div>
+
+    <div class="box">
+      <h3>Inquiry</h3>
+      <p>Got a question? Message us here.</p>
+      
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-links">
+      <a href="#">Home</a>
+      <a href="#">About us</a>
+      <a href="#">promo & discounts</a>
+      <a href="#">Food & Beverages</a>
+      <a href="#">Gallery</a>
+    </div>
+</footer>
+
+</body>
+</html>
