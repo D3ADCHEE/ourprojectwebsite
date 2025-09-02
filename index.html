@@ -11,12 +11,14 @@
  @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 body{
+   
+     overflow-x: hidden; 
     font-family: "Montserrat", sans-serif;
-    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    background-color: rgb(209, 223, 235);
+    background-color: rgb(243, 28, 46);
 }
+
 
 .navbar {
     z-index: 9999;
@@ -48,6 +50,7 @@ li, a{
 
 
 header {
+    overflow: hidden;
     justify-content: flex-end;
     display: flex;
     text-align: right;
@@ -113,7 +116,7 @@ header {
 .container .sogoiny{
     position: absolute;
     left: 48%;
-    top: 25%;
+    top: 23%;
 
 }
 
@@ -143,15 +146,61 @@ header {
     border-radius: 60px;
     border: color rgb(199, 231, 16);
 }
+.btn a:hover{
+    color: red;
 
 
+}
+.clean{
+    font-size: 36px;
+    font-weight: 600;
+    position: absolute;
+    top: 42%;
+    left: 40%;
+}
+
+.clickmoto{
+    position: absolute;
+    left: 30%;
+    top: 100;
+    width: 40%;
+    height: 100%;
+}
+
+.text-container{
+    
+    flex: 2;
+     padding: 30px 45px;
+     min-width: 300px;
+}
+.ABOUTSAATIN{
+    color: rgb(53, 14, 14);
+    text-align: left;
+    font-weight: 500px;
+    font-size: 50px;
+}
+
+.our{
+    text-align: justify;
+    text-align: left;
+    top: 70%;
+    color: rgb(243, 240, 240);
+    font-size: 30px;
+    
+}
+
+.text-container {
+
+  flex: 2;
+  padding: 30px 45px;
+  min-width: 300px;
+}
 
       </style>
     </head>
-    
 
     <body>
-
+        
      <nav class="navbar">
     <header>
     <img class="logo" src="sogokoto.jpg" alt="logo">
@@ -181,10 +230,20 @@ header {
             <h5 class="sogoiny">for inquiry call</h5>
             <h2 class="numberkoto">87900-900</h2>
             <a href="login.html" class="btn">RESERVE NOW</a>
-        </div>
-    </div>
-       
+            <h2 class="clean">SO CLEAN... SO GOOD!</h2>
         
-
+            <div class="text-container"></div>
+            <h1 class="ABOUTSAATIN">ABOUT US</h1>
+            <p class="our">OUR BEGINNINGS
+            Hotel Sogo was founded in 1992 by two individuals who decided to come together to satisfy the public's growing clamor for a better and more convenient low-cost lodging. One was a hotel professional with over 20 years of experience in a leading motel chain, while the other was a commercial developer and an "AAA" licensed contractor.
+        </p>
+        <div class="clickmoto">
+        <a href="promo.html">
+            <img src="promo1.jpg" alt="promo1">
+            </div>
+        </a>
+        </div>
+       </div>    </div>
+</div>
+    </body>
 </html>
-
